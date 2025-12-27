@@ -1,0 +1,45 @@
+package com.tpln.orx.operating.view.hover.constants
+
+public const val ACTION_MAIN_BOTTOM_BAR: String = "action.main_show_or_hide_bottom_bar"
+public const val CLOSE_ACTIVITIES_VIEW: String = "close_activities_view"
+public const val DRAGGING: String = "hover_dragging"
+public const val FIRST: String = "hover_first"
+public const val H5_OPEN_NATIVE_PAGE: String = "h5_open_native_page#"
+public const val HALF: String = "hover_half"
+public const val HALF_BUBBLE: String = "hover_half_bubble"
+public const val HIDE: String = "hover_hide"
+public const val HOME_OPEN_FRAGMENT_TAB_PAGE: String = "home_open_fragment_tab_page"
+public const val HOVER_EVENT_KEY_CHANGE_TAB: String = "hover_event_key_change_tab"
+public const val HOVER_EVENT_KEY_CLICKED_TAB_1: String = "hover_event_key_clicked_tab_1"
+public const val HOVER_EVENT_KEY_CLICKED_TAB_2: String = "hover_event_key_clicked_tab_2"
+public const val HOVER_EVENT_KEY_CLICKED_TAB_4: String = "hover_event_key_clicked_tab_4"
+public const val HOVER_EVENT_KEY_CLICKED_TOP_TAB: String = "hover_event_key_clicked_top_tab"
+public const val HOVER_EVENT_KEY_PLAYER: String = "hover_event_key_player"
+public const val HOVER_EVENT_KEY_RESIDENT_ENTRANCE: String = "hover_event_key_resident_entrance"
+public const val HOVER_EVENT_KEY_START_SCROLL: String = "hover_event_key_start_scroll"
+public const val HOVER_EVENT_KEY_STOP: String = "hover_event_key_stop"
+public const val HOVER_EVENT_KEY_STOP_SCROLL: String = "hover_event_key_stop_scroll"
+public const val HOVER_VIEW_STATE_CHANGE_WITH_HALF: String = "hover_view_state_change_with_half"
+public const val MSG_ARGS_FULL_HIDE: Int = 4102
+public const val MSG_ARGS_FULL_VISIBLE: Int = 4104
+public const val MSG_ARGS_HALF_HIDE: Int = 4100
+public const val MSG_ARGS_PLAYING_TO_HIDE: Int = 4114
+public const val MSG_WHAT_DELAY_HIDE: Int = 4
+public const val MSG_WHAT_DELAY_SHOW: Int = 3
+public const val MSG_WHAT_HIDE_BUBBLE: Int = 2
+public const val MSG_WHAT_ONE: Int = 1
+public const val NORMAL: String = "hover_normal"
+public const val OPEN_BOOK: String = "2"
+public const val OPEN_ETP: String = "1"
+public const val OPEN_GROWTH_PARADISE: String = "3"
+public const val OPEN_OPERATING_ACTIVITIES: String = "5"
+public const val OPEN_RECOMMEND: String = "4"
+public const val animDurationFull: Long = 1000L
+public const val animFullHideMessageDelay: Long = 2000L
+public const val dragMaxCount: Int = 10
+public const val dragMaxTime: Int = 30000
+public const val hoverViewFullHideDelay: Long = 3000L
+public const val maliceDelayMaxTime: Long = 300000L
+public const val maliceDelayTime: Long = 15000L
+public const val moveMaxTime: Int = 10000
+

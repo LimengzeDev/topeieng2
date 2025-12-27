@@ -1,0 +1,23 @@
+package com.tpln.dub.path
+
+public const val AROUTE_AV_SETTLEMENT_OPEN_PATH: String = "/audiovisual/avSettlementOpen"
+public const val DUB_BOOK_PREVIEW_PATH: String = "/dub/book/preview"
+public const val DUB_BOOK_PREVIEW_PATH_DESC: String = "配音组件书籍配音预览"
+public const val DUB_EBOOKFANSLIST_PATH: String = "/dub/circle/ebookfanslist"
+public const val DUB_EBOOKFANSLIST_PATH_DESC: String = "EBook粉丝列表"
+public const val DUB_EBOOKFOLLOWLIST_PATH: String = "/dub/circle/ebookfollowlist"
+public const val DUB_EBOOKFOLLOWLIST_PATH_DESC: String = "EBook关注列表"
+public const val DUB_EBOOKLISTDETAILVIEW_PATH: String = "/dub/circle/ebooklistdetailview"
+public const val DUB_SEG_HOME_NAME: String = "配音组件i配音片段配音首页"
+public const val DUB_SEG_HOME_PATH: String = "/dub/seg/home"
+public const val DUB_SEG_PUBLISH_NAME: String = "配音组件i配音片段配音发布页"
+public const val DUB_SEG_PUBLISH_PATH: String = "/dub/seg/publish"
+public const val DUB_TALENT_SHOW_VOICE_RESULT_NAME_DUB: String = "配音组件配音结算界面"
+public const val DUB_TALENT_SHOW_VOICE_RESULT_PATH_DUB: String = "/dub/game/voice_result"
+public const val DUB_VIDEO_MAIN_PATH: String = "/dub/video/main"
+public const val DUB_VIDEO_MAIN_PATH_DESC: String = "配音组件视频i配音主页面"
+public const val DUB_VIDEO_PREVIEW_PATH: String = "/dub/video/preview"
+public const val DUB_VIDEO_PREVIEW_PATH_DESC: String = "配音组件视频I配音预览"
+public const val DUB_VIDEO_VIDEOLIST_PATH: String = "/dub/video/videolist"
+public const val DUB_VIDEO_VIDEOLIST_PATH_DESC: String = "配音组件视频i配音个人列表"
+
